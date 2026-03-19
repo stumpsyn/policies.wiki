@@ -1,1 +1,2 @@
-Welcome to the policies wiki!
+[
+](https://github.com/stumpsyn/policies.wiki.git)
